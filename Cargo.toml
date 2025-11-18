@@ -76,3 +76,5 @@ allowed_external_types = [
   "windows_sys::Win32::Networking::WinSock::socklen_t",
   "windows_sys::Win32::Networking::WinSock::ADDRESS_FAMILY",
 ]
+
+#[workspace]
